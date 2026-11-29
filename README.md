@@ -46,6 +46,7 @@ integration supports before installing it.
   and credential-expiry/recovery scenarios have not all been tested with
   physical devices.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 This integration is not included in the Marketplace's standard catalog. To
@@ -61,6 +62,7 @@ repository:
 
 Do not install this integration alongside another integration with the
 `delonghi_comfort` domain.
+<!-- ha-marketplace:exclude-end -->
 
 ## Diagnostics and support
 
