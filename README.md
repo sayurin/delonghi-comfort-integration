@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/sayurin/delonghi-comfort-integration?style=flat&color=gold)](https://github.com/sayurin/delonghi-comfort-integration)
 
 An unofficial Home Assistant integration for De'Longhi Multi Dynamic Heaters.
-It requires **Home Assistant 2026.11.0 or later**, a De'Longhi Comfort account,
+It requires **Home Assistant 2026.12.2 or later**, a De'Longhi Comfort account,
 and an internet connection.
 
 This integration uses an unofficial cloud API, which may change or stop working.
@@ -79,6 +79,16 @@ the Home Assistant and integration versions, device model, a description of the
 problem, and sanitized logs. Do not share passwords, tokens, email addresses,
 DSNs, or serial numbers. Home Assistant's Config Entry storage is not guaranteed
 to be encrypted; protect your configuration, backups, and logs.
+
+<!-- ha-marketplace:exclude-start -->
+## Development dependency security
+
+As a temporary workaround for the unpatched `orjson` vulnerabilities, the uv
+development environment excludes `orjson`. Home Assistant 2026.12.2 supplies the
+patched `meteorjson` fork and a compatibility shim for `orjson` imports. The
+excluded package remains a declared dependency of Home Assistant and some of its
+dependencies.
+<!-- ha-marketplace:exclude-end -->
 
 ## License
 
