@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/sayurin/delonghi-comfort-integration/compare/v0.2.1...v0.2.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** mitigate orjson vulnerabilities in development ([#33](https://github.com/sayurin/delonghi-comfort-integration/issues/33)) ([61e88e3](https://github.com/sayurin/delonghi-comfort-integration/commit/61e88e34b5ac1d2faea8220ca6dae663f851d8bb))
+
 ## [0.2.1](https://github.com/sayurin/delonghi-comfort-integration/compare/v0.2.0...v0.2.1) (2026-11-22)
 
 
