@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/sayurin/delonghi-comfort-integration?style=flat&color=gold)](https://github.com/sayurin/delonghi-comfort-integration)
 
 デロンギ マルチダイナミックヒーター用の、非公式 Home Assistant
-インテグレーションです。**Home Assistant 2026.11.0 以降**、
+インテグレーションです。**Home Assistant 2027.1.0 以降**、
 De'Longhi Comfort アカウントとインターネット接続が必要です。
 
 非公式クラウド API を利用しているため、仕様変更やサービス終了により

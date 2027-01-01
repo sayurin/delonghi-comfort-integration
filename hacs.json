@@ -1,6 +1,6 @@
 {
   "name": "De'Longhi Comfort",
-  "homeassistant": "2026.12.2",
+  "homeassistant": "2027.1.0b0",
   "zip_release": true,
   "filename": "delonghi_comfort.zip",
   "hide_default_branch": true

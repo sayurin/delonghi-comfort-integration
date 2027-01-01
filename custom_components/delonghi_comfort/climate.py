@@ -5,11 +5,12 @@ from typing import Any
 from homeassistant.components.climate import (
     ClimateEntity,
     ClimateEntityFeature,
+    ClimateServiceArgument,
     HVACAction,
     HVACMode,
 )
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import ATTR_TEMPERATURE, UnitOfTemperature
+from homeassistant.const import UnitOfTemperature
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
@@ -156,7 +157,7 @@ class DeLonghiHeater(CoordinatorEntity[DeLonghiCoordinator], ClimateEntity):
 
     async def async_set_temperature(self, **kwargs: Any) -> None:
         """Set new target temperature."""
-        temperature = numeric_value(kwargs.get(ATTR_TEMPERATURE))
+        temperature = numeric_value(kwargs.get(ClimateServiceArgument.TEMPERATURE))
         min_temp = self.min_temp
         max_temp = self.max_temp
         temperature_step = self.target_temperature_step

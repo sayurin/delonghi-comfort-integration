@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/sayurin/delonghi-comfort-integration?style=flat&color=gold)](https://github.com/sayurin/delonghi-comfort-integration)
 
 An unofficial Home Assistant integration for De'Longhi Multi Dynamic Heaters.
-It requires **Home Assistant 2026.12.2 or later**, a De'Longhi Comfort account,
+It requires **Home Assistant 2027.1.0 or later**, a De'Longhi Comfort account,
 and an internet connection.
 
 This integration uses an unofficial cloud API, which may change or stop working.
